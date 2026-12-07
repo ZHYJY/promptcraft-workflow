@@ -1,0 +1,66 @@
+[
+  {
+    "query": "生成一个提示词，让AI完成实证研究。",
+    "should_trigger": true
+  },
+  {
+    "query": "优化这段prompt，模型总是忽略格式。",
+    "should_trigger": true
+  },
+  {
+    "query": "帮我写一份网站开发Agent任务书。",
+    "should_trigger": true
+  },
+  {
+    "query": "请评估两个系统提示词的优劣。",
+    "should_trigger": true
+  },
+  {
+    "query": "将此提示词迁移到Claude。",
+    "should_trigger": true
+  },
+  {
+    "query": "用PromptCraft生成音乐制作提示词。",
+    "should_trigger": true
+  },
+  {
+    "query": "我需要一套项目申报AI工作流指令。",
+    "should_trigger": true
+  },
+  {
+    "query": "生成可复用的JSON提取system prompt。",
+    "should_trigger": true
+  },
+  {
+    "query": "根据这张表计算销售总额。",
+    "should_trigger": false
+  },
+  {
+    "query": "请直接帮我修改这篇论文的摘要。",
+    "should_trigger": false
+  },
+  {
+    "query": "把这段英文翻译成中文。",
+    "should_trigger": false
+  },
+  {
+    "query": "我现在需要一份实际的PPT文件。",
+    "should_trigger": false
+  },
+  {
+    "query": "帮我查询最新政策。",
+    "should_trigger": false
+  },
+  {
+    "query": "帮我修复仓库里的构建错误。",
+    "should_trigger": false
+  },
+  {
+    "query": "请制作一段原创音乐。",
+    "should_trigger": false
+  },
+  {
+    "query": "解释什么是双重差分。",
+    "should_trigger": false
+  }
+]
