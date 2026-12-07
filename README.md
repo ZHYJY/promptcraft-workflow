@@ -75,7 +75,7 @@ scripts/
 
 ## 安装
 
-支持 Agent Skills 的宿主：把本仓库内容作为一个名为 `promptcraft-workflow` 的目录放进宿主的 skills 目录（目录名需与 `SKILL.md` 里的 `name` 一致），按该宿主官方文档安装；入口是 `SKILL.md`，`references/` 按需加载。
+装到能加载 Skill 的 AI 工具里（Claude Code、Cursor、豆包工作模式、WorkBuddy 这类支持 Agent Skills 的客户端）：把本仓库内容作为一个名为 `promptcraft-workflow` 的文件夹放进它的 skills 目录，文件夹名要和 `SKILL.md` 里的 `name` 一致；具体路径按该工具的官方说明来。入口是 `SKILL.md`，`references/` 按需加载。
 
 普通聊天工具：若支持项目文件或附件，提供 `SKILL.md` + `references/router.md` + 与任务相关的模块文件，并明确要求遵循；如果只支持纯文本，粘贴 `SKILL.md` 和对应模块即可。不保证普通聊天环境会自动激活 Skill，也不声称已在任何具体平台完成安装。
 
